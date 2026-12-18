@@ -96,6 +96,12 @@ const known: Record<
       astra: "One strike, chimes and bells.",
     },
   },
+  sonnwend: {
+    kind: "Goa trance",
+    text: "Acid lines spiral round a solstice fire.",
+    color: "#c58cff",
+    notes: { "": "A rolling bass, acid and a theme." },
+  },
 };
 const fallbackColors = ["#9ff0d6", "#ff9aa6", "#a3a7b0", "#ffaa3c"];
 

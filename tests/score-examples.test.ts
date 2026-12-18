@@ -32,6 +32,7 @@ const EXPECTED: Record<
   "servus-fable.music.js": { bars: 8, bpm: 64, events: [70, 110], once: true },
   "servus-astra.music.js": { bars: 8, bpm: 100, events: [20, 30], once: true },
   "servus-neon.music.js": { bars: 8, bpm: 80, events: [110, 180], once: true },
+  "sonnwend.music.js": { bars: 64, bpm: 145, events: [3420, 5140] },
   "wolkerl-fable.music.js": { bars: 16, bpm: 148, events: [720, 1090] },
   "wolkerl-astra.music.js": { bars: 16, bpm: 146, events: [460, 690] },
   "wolkerl-neon.music.js": { bars: 16, bpm: 140, events: [640, 970] },
